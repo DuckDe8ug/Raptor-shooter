@@ -1,0 +1,34 @@
+# Godot 4 editor cache and imported resource cache (regenerated on first open)
+.godot/
+
+# Export / build output
+export/
+exports/
+build/
+dist/
+*.tmp
+*.TMP
+*~
+*.swp
+
+# Imported translations generated from CSV
+*.translation
+
+# Export credentials and packaged builds
+export.cfg
+export_credentials.cfg
+*.apk
+*.aab
+*.ipa
+*.exe
+*.x86_64
+*.app
+*.zip
+
+# Optional MP3 listening previews (regenerate with: python3 tools/make_music.py)
+assets/audio/preview_mp3/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.uid.bak

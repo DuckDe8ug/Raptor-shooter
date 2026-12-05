@@ -1,0 +1,25 @@
+# Text
+*.gd        text eol=lf
+*.tscn      text eol=lf
+*.tres      text eol=lf
+*.import    text eol=lf
+*.gdshader  text eol=lf
+*.shader    text eol=lf
+*.md        text eol=lf
+*.py        text eol=lf
+*.json      text eol=lf
+*.csv       text eol=lf
+*.geojson   text eol=lf
+*.godot     text eol=lf
+.gitignore  text eol=lf
+.gitattributes text eol=lf
+.gdignore   text eol=lf
+
+# Binary assets (do not diff or alter line endings)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.ogg  binary
+*.wav  binary
+*.mp3  binary
