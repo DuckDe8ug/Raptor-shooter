@@ -1,4 +1,4 @@
-# Baltic Static
+# Raptor shooter
 
 Vertical-scrolling shooter (Raptor-inspired) over Latvia, with an EMP / radar twist.
 Godot **4.7** (GDScript, GL Compatibility renderer). Art is AI-generated sprites in `assets/` (see `assets/PROMPTS.md`); every visual falls back to code-drawn vectors if a texture is missing, so the game always runs. See [DESIGN.md](DESIGN.md) for the design, upgrades, enemies and roadmap.
